@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-01T16:29:23.064Z",
-  "generatedAtDisplay": "2026-12-02 00:29 BJT",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T21:55:22.618Z",
+  "generatedAtDisplay": "2026-12-03 05:55 BJT",
   "timezone": "Asia/Shanghai",
   "schedule": {
     "cronUtc": "30 0 * * *",
@@ -32,7 +32,7 @@
       "href": "alpha/alerts.html",
       "metrics": [
         "F&G 12/100",
-        "SOL +3.43%"
+        "SOL -2.29%"
       ]
     },
     {
@@ -40,11 +40,11 @@
       "icon": "💧",
       "category": "流动性",
       "title": "BTCUSDT 成交额领先",
-      "body": "Binance 24 小时成交额约 $1.64B，成交笔数 5,252,627。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
+      "body": "Binance 24 小时成交额约 $1.08B，成交笔数 4,560,954。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
       "href": "signals/?type=flow",
       "metrics": [
-        "$1.64B",
-        "5,252,627 trades"
+        "$1.08B",
+        "4,560,954 trades"
       ]
     },
     {
@@ -52,11 +52,11 @@
       "icon": "🪙",
       "category": "稳定币",
       "title": "USDT 稳定币供给位于前列",
-      "body": "Tether 流通供给约 $173.16B，当前价格约 $0.9990。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
+      "body": "Tether 流通供给约 $172.97B，当前价格约 $0.9988。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
       "href": "sources/#live-data",
       "metrics": [
-        "$173.16B",
-        "$0.9990"
+        "$172.97B",
+        "$0.9988"
       ]
     },
     {
@@ -64,22 +64,22 @@
       "icon": "📈",
       "category": "DeFi 与链上资金",
       "title": "Lido 保持 TVL 前列",
-      "body": "Lido 当前 TVL 约 $16.44B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
+      "body": "Lido 当前 TVL 约 $16.22B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
       "href": "alpha/report.html?project=defi-revenue",
       "metrics": [
-        "$16.44B",
-        "Ethereum $36.85B"
+        "$16.22B",
+        "Ethereum $36.51B"
       ]
     },
     {
       "id": "risk",
       "icon": "⚠️",
       "category": "风险与热点",
-      "title": "POTS Money 安全事件进入风险样本",
-      "body": "公开安全事件库记录 POTS Money 损失约 $5.72M，类型为 Key Compromise。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
+      "title": "Unlock Protocol 安全事件进入风险样本",
+      "body": "公开安全事件库记录 Unlock Protocol 损失约 $19.2K，类型为 Governance。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
       "href": "alpha/watchlist.html?status=risk",
       "metrics": [
-        "$5.72M",
+        "$19.2K",
         "solana boost"
       ]
     }
