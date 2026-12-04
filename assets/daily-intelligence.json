@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T21:55:22.618Z",
-  "generatedAtDisplay": "2026-12-03 05:55 BJT",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T01:22:05.192Z",
+  "generatedAtDisplay": "2026-12-04 09:22 BJT",
   "timezone": "Asia/Shanghai",
   "schedule": {
     "cronUtc": "30 0 * * *",
@@ -27,12 +27,12 @@
       "id": "sentiment",
       "icon": "🧭",
       "category": "市场情绪",
-      "title": "市场情绪：Extreme Fear 12/100",
+      "title": "市场情绪：Extreme Fear 6/100",
       "body": "Fear & Greed 当前为 Extreme Fear。它不是交易指令，但能帮助解释今天的风险偏好：极端恐惧看流动性压力，极端贪婪提高追高风险权重。",
       "href": "alpha/alerts.html",
       "metrics": [
-        "F&G 12/100",
-        "SOL -2.29%"
+        "F&G 6/100",
+        "BTC -10.52%"
       ]
     },
     {
@@ -40,11 +40,11 @@
       "icon": "💧",
       "category": "流动性",
       "title": "BTCUSDT 成交额领先",
-      "body": "Binance 24 小时成交额约 $1.08B，成交笔数 4,560,954。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
+      "body": "Binance 24 小时成交额约 $6.97B，成交笔数 15,326,743。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
       "href": "signals/?type=flow",
       "metrics": [
-        "$1.08B",
-        "4,560,954 trades"
+        "$6.97B",
+        "15,326,743 trades"
       ]
     },
     {
@@ -52,11 +52,11 @@
       "icon": "🪙",
       "category": "稳定币",
       "title": "USDT 稳定币供给位于前列",
-      "body": "Tether 流通供给约 $172.97B，当前价格约 $0.9988。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
+      "body": "Tether 流通供给约 $172.79B，当前价格约 $0.9983。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
       "href": "sources/#live-data",
       "metrics": [
-        "$172.97B",
-        "$0.9988"
+        "$172.79B",
+        "$0.9983"
       ]
     },
     {
@@ -64,23 +64,23 @@
       "icon": "📈",
       "category": "DeFi 与链上资金",
       "title": "Lido 保持 TVL 前列",
-      "body": "Lido 当前 TVL 约 $16.22B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
+      "body": "Lido 当前 TVL 约 $15.7B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
       "href": "alpha/report.html?project=defi-revenue",
       "metrics": [
-        "$16.22B",
-        "Ethereum $36.51B"
+        "$15.7B",
+        "Ethereum $35.09B"
       ]
     },
     {
       "id": "risk",
       "icon": "⚠️",
       "category": "风险与热点",
-      "title": "Unlock Protocol 安全事件进入风险样本",
-      "body": "公开安全事件库记录 Unlock Protocol 损失约 $19.2K，类型为 Governance。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
+      "title": "ApeChain Bridge 安全事件进入风险样本",
+      "body": "公开安全事件库记录 ApeChain Bridge 损失约 $9.87M，类型为 Token & Share Accounting。同时 DEX 热点 elysium 新币仍应默认进入风险观察池。",
       "href": "alpha/watchlist.html?status=risk",
       "metrics": [
-        "$19.2K",
-        "solana boost"
+        "$9.87M",
+        "elysium boost"
       ]
     }
   ]
