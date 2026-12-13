@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T14:59:59.610Z",
-  "generatedAtDisplay": "2026-12-12 22:59 BJT",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T13:45:05.715Z",
+  "generatedAtDisplay": "2026-12-13 21:45 BJT",
   "timezone": "Asia/Shanghai",
   "schedule": {
     "cronUtc": "30 0 * * *",
@@ -32,7 +32,7 @@
       "href": "alpha/alerts.html",
       "metrics": [
         "F&G 7/100",
-        "BTC +5.14%"
+        "ETH +0.79%"
       ]
     },
     {
@@ -40,11 +40,11 @@
       "icon": "💧",
       "category": "流动性",
       "title": "BTCUSDT 成交额领先",
-      "body": "Binance 24 小时成交额约 $1.02B，成交笔数 3,936,276。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
+      "body": "Binance 24 小时成交额约 $749.06M，成交笔数 2,932,153。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
       "href": "signals/?type=flow",
       "metrics": [
-        "$1.02B",
-        "3,936,276 trades"
+        "$749.06M",
+        "2,932,153 trades"
       ]
     },
     {
@@ -52,11 +52,11 @@
       "icon": "🪙",
       "category": "稳定币",
       "title": "USDT 稳定币供给位于前列",
-      "body": "Tether 流通供给约 $172.33B，当前价格约 $0.9995。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
+      "body": "Tether 流通供给约 $172.31B，当前价格约 $0.9994。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
       "href": "sources/#live-data",
       "metrics": [
-        "$172.33B",
-        "$0.9995"
+        "$172.31B",
+        "$0.9994"
       ]
     },
     {
@@ -64,22 +64,22 @@
       "icon": "📈",
       "category": "DeFi 与链上资金",
       "title": "Lido Liquid Staking 保持 TVL 前列",
-      "body": "Lido Liquid Staking 当前 TVL 约 $14.18B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
+      "body": "Lido Liquid Staking 当前 TVL 约 $14.22B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
       "href": "alpha/report.html?project=defi-revenue",
       "metrics": [
-        "$14.18B",
-        "Ethereum $32.3B"
+        "$14.22B",
+        "Ethereum $32.28B"
       ]
     },
     {
       "id": "risk",
       "icon": "⚠️",
       "category": "风险与热点",
-      "title": "Astroport 安全事件进入风险样本",
-      "body": "公开安全事件库记录 Astroport 损失约 $6.85K，类型为 Oracle Manipulation。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
+      "title": "Hylo Protocol 安全事件进入风险样本",
+      "body": "公开安全事件库记录 Hylo Protocol 损失约 $5.19M，类型为 Oracle Manipulation。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
       "href": "alpha/watchlist.html?status=risk",
       "metrics": [
-        "$6.85K",
+        "$5.19M",
         "solana boost"
       ]
     }
