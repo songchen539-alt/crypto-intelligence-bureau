@@ -1,8 +1,8 @@
 {
   "version": 1,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T19:46:14.875Z",
-  "generatedAtDisplay": "2026-12-16 03:46 BJT",
+  "generatedAt": "2026-12-16T11:53:08.012Z",
+  "generatedAtDisplay": "2026-12-16 19:53 BJT",
   "timezone": "Asia/Shanghai",
   "schedule": {
     "cronUtc": "30 0 * * *",
@@ -27,12 +27,12 @@
       "id": "sentiment",
       "icon": "🧭",
       "category": "市场情绪",
-      "title": "市场情绪：Extreme Fear 5/100",
+      "title": "市场情绪：Extreme Fear 6/100",
       "body": "Fear & Greed 当前为 Extreme Fear。它不是交易指令，但能帮助解释今天的风险偏好：极端恐惧看流动性压力，极端贪婪提高追高风险权重。",
       "href": "alpha/alerts.html",
       "metrics": [
-        "F&G 5/100",
-        "BTC -2.65%"
+        "F&G 6/100",
+        "BTC -3.11%"
       ]
     },
     {
@@ -40,11 +40,11 @@
       "icon": "💧",
       "category": "流动性",
       "title": "BTCUSDT 成交额领先",
-      "body": "Binance 24 小时成交额约 $2.03B，成交笔数 7,712,102。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
+      "body": "Binance 24 小时成交额约 $1.5B，成交笔数 6,004,249。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
       "href": "signals/?type=flow",
       "metrics": [
-        "$2.03B",
-        "7,712,102 trades"
+        "$1.5B",
+        "6,004,249 trades"
       ]
     },
     {
@@ -52,11 +52,11 @@
       "icon": "🪙",
       "category": "稳定币",
       "title": "USDT 稳定币供给位于前列",
-      "body": "Tether 流通供给约 $172.28B，当前价格约 $0.9990。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
+      "body": "Tether 流通供给约 $172.23B，当前价格约 $0.9988。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
       "href": "sources/#live-data",
       "metrics": [
-        "$172.28B",
-        "$0.9990"
+        "$172.23B",
+        "$0.9988"
       ]
     },
     {
@@ -64,22 +64,22 @@
       "icon": "📈",
       "category": "DeFi 与链上资金",
       "title": "Lido Liquid Staking 保持 TVL 前列",
-      "body": "Lido Liquid Staking 当前 TVL 约 $13.53B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
+      "body": "Lido Liquid Staking 当前 TVL 约 $13.3B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
       "href": "alpha/report.html?project=defi-revenue",
       "metrics": [
-        "$13.53B",
-        "Ethereum $30.99B"
+        "$13.3B",
+        "Ethereum $30.4B"
       ]
     },
     {
       "id": "risk",
       "icon": "⚠️",
       "category": "风险与热点",
-      "title": "Dymension 安全事件进入风险样本",
-      "body": "公开安全事件库记录 Dymension 损失约 $379K，类型为 Protocol Logic。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
+      "title": "PoolTogether V3 安全事件进入风险样本",
+      "body": "公开安全事件库记录 PoolTogether V3 损失约 $157K，类型为 Access Control。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
       "href": "alpha/watchlist.html?status=risk",
       "metrics": [
-        "$379K",
+        "$157K",
         "solana boost"
       ]
     }
