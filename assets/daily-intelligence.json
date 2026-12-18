@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T06:24:59.706Z",
-  "generatedAtDisplay": "2026-12-17 14:24 BJT",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:47:23.140Z",
+  "generatedAtDisplay": "2026-12-18 13:47 BJT",
   "timezone": "Asia/Shanghai",
   "schedule": {
     "cronUtc": "30 0 * * *",
@@ -32,7 +32,7 @@
       "href": "alpha/alerts.html",
       "metrics": [
         "F&G 8/100",
-        "BTC +1.07%"
+        "ETH +2.04%"
       ]
     },
     {
@@ -40,11 +40,11 @@
       "icon": "💧",
       "category": "流动性",
       "title": "BTCUSDT 成交额领先",
-      "body": "Binance 24 小时成交额约 $1.53B，成交笔数 5,181,605。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
+      "body": "Binance 24 小时成交额约 $1.31B，成交笔数 4,715,991。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
       "href": "signals/?type=flow",
       "metrics": [
-        "$1.53B",
-        "5,181,605 trades"
+        "$1.31B",
+        "4,715,991 trades"
       ]
     },
     {
@@ -52,11 +52,11 @@
       "icon": "🪙",
       "category": "稳定币",
       "title": "USDT 稳定币供给位于前列",
-      "body": "Tether 流通供给约 $171.3B，当前价格约 $0.9987。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
+      "body": "Tether 流通供给约 $171.42B，当前价格约 $0.9986。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
       "href": "sources/#live-data",
       "metrics": [
-        "$171.3B",
-        "$0.9987"
+        "$171.42B",
+        "$0.9986"
       ]
     },
     {
@@ -64,22 +64,22 @@
       "icon": "📈",
       "category": "DeFi 与链上资金",
       "title": "Lido Liquid Staking 保持 TVL 前列",
-      "body": "Lido Liquid Staking 当前 TVL 约 $13.49B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
+      "body": "Lido Liquid Staking 当前 TVL 约 $13.78B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
       "href": "alpha/report.html?project=defi-revenue",
       "metrics": [
-        "$13.49B",
-        "Ethereum $31.06B"
+        "$13.78B",
+        "Ethereum $31.47B"
       ]
     },
     {
       "id": "risk",
       "icon": "⚠️",
       "category": "风险与热点",
-      "title": "Initia 安全事件进入风险样本",
-      "body": "公开安全事件库记录 Initia 损失约 $3.5M，类型为 Access Control。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
+      "title": "CosmicSignatureGame 安全事件进入风险样本",
+      "body": "公开安全事件库记录 CosmicSignatureGame 损失约 $17.2K，类型为 Protocol Logic。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
       "href": "alpha/watchlist.html?status=risk",
       "metrics": [
-        "$3.5M",
+        "$17.2K",
         "solana boost"
       ]
     }
