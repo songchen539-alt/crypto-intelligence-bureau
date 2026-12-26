@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T06:48:14.006Z",
-  "generatedAtDisplay": "2026-12-25 14:48 BJT",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T06:29:30.806Z",
+  "generatedAtDisplay": "2026-12-26 14:29 BJT",
   "timezone": "Asia/Shanghai",
   "schedule": {
     "cronUtc": "30 0 * * *",
@@ -32,7 +32,7 @@
       "href": "alpha/alerts.html",
       "metrics": [
         "F&G 15/100",
-        "BTC +4.34%"
+        "SOL -3.11%"
       ]
     },
     {
@@ -40,11 +40,11 @@
       "icon": "💧",
       "category": "流动性",
       "title": "BTCUSDT 成交额领先",
-      "body": "Binance 24 小时成交额约 $1.55B，成交笔数 5,081,830。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
+      "body": "Binance 24 小时成交额约 $1.22B，成交笔数 3,706,884。高流动性资产适合作为今天市场方向和风险偏好的锚点。",
       "href": "signals/?type=flow",
       "metrics": [
-        "$1.55B",
-        "5,081,830 trades"
+        "$1.22B",
+        "3,706,884 trades"
       ]
     },
     {
@@ -52,11 +52,11 @@
       "icon": "🪙",
       "category": "稳定币",
       "title": "USDT 稳定币供给位于前列",
-      "body": "Tether 流通供给约 $169.54B，当前价格约 $0.9993。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
+      "body": "Tether 流通供给约 $169.38B，当前价格约 $0.9992。稳定币供给和脱锚风险会影响 DeFi 收益、链上流动性和整体风险偏好。",
       "href": "sources/#live-data",
       "metrics": [
-        "$169.54B",
-        "$0.9993"
+        "$169.38B",
+        "$0.9992"
       ]
     },
     {
@@ -64,22 +64,22 @@
       "icon": "📈",
       "category": "DeFi 与链上资金",
       "title": "Lido Liquid Staking 保持 TVL 前列",
-      "body": "Lido Liquid Staking 当前 TVL 约 $15.09B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
+      "body": "Lido Liquid Staking 当前 TVL 约 $15.02B。链级资金方面，Ethereum 仍是重点观察生态。TVL 不能直接代表代币价值，但能决定哪些项目值得进入 Alpha 评分。",
       "href": "alpha/report.html?project=defi-revenue",
       "metrics": [
-        "$15.09B",
-        "Ethereum $33.39B"
+        "$15.02B",
+        "Ethereum $33.41B"
       ]
     },
     {
       "id": "risk",
       "icon": "⚠️",
       "category": "风险与热点",
-      "title": "CoTrader (Bancor LM fund) 安全事件进入风险样本",
-      "body": "公开安全事件库记录 CoTrader (Bancor LM fund) 损失约 $13.98K，类型为 Oracle Manipulation。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
+      "title": "Sifi 安全事件进入风险样本",
+      "body": "公开安全事件库记录 Sifi 损失约 $234K，类型为 Input Validation。同时 DEX 热点 solana 新币仍应默认进入风险观察池。",
       "href": "alpha/watchlist.html?status=risk",
       "metrics": [
-        "$13.98K",
+        "$234K",
         "solana boost"
       ]
     }
